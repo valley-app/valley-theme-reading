@@ -1,0 +1,12 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "version": "1.0.0",
+  "description": "Warm paper in Light and soft charcoal in Dark for comfortable reading.",
+  "author": [
+    "nausicaa"
+  ],
+  "authorUrl": [
+    "https://github.com/nausicaa-io"
+  ]
+}
