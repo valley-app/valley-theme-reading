@@ -279,6 +279,19 @@
 }
 
 :root:where([data-design-theme='reading']) {
+  --content-text: var(--title-color);
+  --content-muted: color-mix(in srgb, var(--text-secondary) 60%, var(--title-color));
+  --surface-raised: var(--container-color-light);
+  --input-elevated-bg: var(--control-bg);
+  --input-elevated-border: var(--control-border);
+  --input-elevated-placeholder: var(--content-muted);
+  --input-elevated-shadow: none;
+  --hover-bg-strong: color-mix(in srgb, var(--title-color) 14%, var(--container-color));
+  --menu-glass-bg: var(--menu-bg);
+  --menu-glass-border: var(--menu-border);
+  --menu-glass-shadow: var(--shadow-menu);
+  --button-contrast-bg: var(--title-color);
+  --button-contrast-text: var(--pane-bg);
   --default-interface-font: 'Avenir Next', system-ui, sans-serif;
   --default-text-font: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
   --default-mono-font: 'SFMono-Regular', Consolas, monospace;
@@ -317,6 +330,7 @@
   --control-text: var(--text-color);
   --control-border: var(--border-medium);
   --control-radius: 4px;
+  --shadow-menu: 0 8px 30px color-mix(in srgb, var(--text-color) 14%, transparent);
   --menu-bg: var(--pane-bg);
   --menu-border: var(--border-medium);
   --menu-text: var(--text-color);
@@ -356,6 +370,6 @@
 
 :where([data-design-theme='reading']) :is(.sidebar, .right-sidebar) { background-image: linear-gradient(90deg, transparent, color-mix(in srgb, var(--text-color) 3%, transparent)); }
 
-:where([data-design-theme='reading']) :is(.ctx-menu, .ctx-popover, .modal) { box-shadow: 0 8px 30px color-mix(in srgb, var(--text-color) 14%, transparent); }
+:where([data-design-theme='reading']) :is(.ctx-menu, .ctx-popover, .modal) { box-shadow: var(--shadow-menu); }
 
 :where([data-design-theme='reading']) .status-bar { font-size: var(--smaller-font-size); }
