@@ -1,8 +1,8 @@
 {
   "id": "reading",
   "name": "Reading",
-  "version": "2.0.0",
-  "description": "Parchment and warm charcoal: book typography, a quiet narrow reading column, relaxed lines, and discreet chrome.",
+  "version": "2.1.0",
+  "description": "Parchment and warm charcoal: book typography sized for long reading, a calm column of about 66 characters, warm tooltips and discreet chrome without accent bars.",
   "author": [
     "nausicaa"
   ],
