@@ -353,7 +353,7 @@
   --markdown-text: var(--text-color);
   --markdown-font: var(--body-font);
   --markdown-heading-font: var(--body-font);
-  --markdown-size: calc(var(--text-font-size) + 1px);
+  --markdown-size: calc(var(--text-font-size) * .9);
   --markdown-line-height: 1.6;
   --markdown-paragraph-spacing: 1em;
   --markdown-list-spacing: .3em;
