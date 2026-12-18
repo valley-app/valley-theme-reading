@@ -440,3 +440,5 @@
 :where([data-design-theme='reading']) :is(.ctx-menu, .ctx-popover, .modal) { box-shadow: var(--shadow-menu); }
 
 :where([data-design-theme='reading']) .status-bar { font-size: var(--smaller-font-size); }
+
+:where([data-design-theme='reading']) .tab-bar.tab-bar-icon-only { border-bottom-color: var(--border-light); }
