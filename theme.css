@@ -102,6 +102,7 @@
   --color-slate-on: #ffffff;
   --accent-color: #886039;
   --accent-contrast: #fffaf0;
+  --accent-button-text: #fffaf0;
   --selection-color: 140, 110, 70;
   --accent-tint-bg: color-mix(in srgb, #886039 15%, transparent);
   --accent-tint-text: #80592f;
@@ -174,6 +175,7 @@
   --hover-bg: color-mix(in srgb, #d8b98e 9%, transparent);
   --accent-color: #d8b98e;
   --accent-contrast: #282014;
+  --accent-button-text: #282014;
   --selection-color: 195, 155, 113;
   --accent-tint-bg: color-mix(in srgb, #d8b98e 15%, transparent);
   --accent-tint-text: #d8b98e;
