@@ -49,8 +49,8 @@ Calendar, sidebars, menus and tooltips take the paper colours, the sans-serif in
 ## Paper by day, charcoal by night
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="Settings open on Themes, with Reading selected and its open-book icon shown.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Light sets soft brown ink on warm paper; Dark sets warm light text on charcoal. Neither mode uses pure white or black for the page or its text. The theme follows Valley's Light and Dark appearance, which you switch in the status bar.

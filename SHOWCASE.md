@@ -1,5 +1,7 @@
 # Reading
 
+## A book-like page for your notes
+
 Settle in with long notes: warm paper and soft brown ink in Light, warm charcoal in Dark, and a book serif in a calm column of about 66 characters.
 
 ![A reading-circle note in reading view, set in a serif typeface in a narrow centred column, with the file tree open on the left.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Calendar, sidebars, menus and tooltips take the paper colours, the sans-serif in
 
 ## Paper by day, charcoal by night
 
-![Settings open on Themes, with Reading selected and its open-book icon shown.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Light sets soft brown ink on warm paper; Dark sets warm light text on charcoal. Neither mode uses pure white or black for the page or its text. The theme follows Valley's Light and Dark appearance, which you switch in the status bar.
 
