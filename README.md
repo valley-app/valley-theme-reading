@@ -41,7 +41,7 @@ Editing keeps the same column and serif. Code blocks use warm syntax colours on 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="The Calendar week view with the studio's events, in the same warm colours and typefaces as the notes.">
+  <img src="gallery/light/calendar.png" alt="The Calendar week view with editorial meetings, interviews and the reading circle, in the same warm colours and typefaces as the notes.">
 </picture>
 
 Calendar, sidebars, menus and tooltips take the paper colours, the sans-serif interface type and crisp 7px corners. The named colours and chart colours that plugins use are tuned for both modes.

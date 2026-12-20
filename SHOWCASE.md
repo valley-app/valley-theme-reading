@@ -16,7 +16,7 @@ Editing keeps the same column and serif. Code blocks use warm syntax colours on 
 
 ## The same calm in every plugin
 
-![The Calendar week view with the studio's events, in the same warm colours and typefaces as the notes.](gallery/dark/calendar.png)
+![The Calendar week view with editorial meetings, interviews and the reading circle, in the same warm colours and typefaces as the notes.](gallery/dark/calendar.png)
 
 Calendar, sidebars, menus and tooltips take the paper colours, the sans-serif interface type and crisp 7px corners. The named colours and chart colours that plugins use are tuned for both modes.
 
